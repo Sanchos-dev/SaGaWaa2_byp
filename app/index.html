@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<title>bypass by sanchos</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; width: 100%; height: 100%;
+    background: #000000; overflow: hidden;
+    font-family: "SamsungOne", "Roboto", Arial, sans-serif;
+    -webkit-user-select: none; user-select: none;
+  }
+  .wrap {
+    position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+    display: flex; flex-direction: column;
+    align-items: center; justify-content: center;
+    text-align: center;
+    box-sizing: border-box;
+  }
+  .icon {
+    width: 88px; height: 88px;
+    display: block;
+  }
+  .title {
+    margin-top: 14px;
+    color: #00e676; font-size: 24px; font-weight: 700;
+    letter-spacing: 0.2px; line-height: 1.15;
+  }
+  .sub {
+    margin-top: 8px; color: #9dffcd; font-size: 13px;
+    letter-spacing: 0.4px; line-height: 1.2;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <img class="icon" src="icon.png" alt="open source">
+    <div class="title">bypass by sanchos</div>
+    <div class="sub">fuck samsung tizen alive</div>
+  </div>
+  <script>
+    document.addEventListener("tizenhwkey", function (e) {
+      if (e.keyName !== "back") return;
+      try {
+        tizen.application.getCurrentApplication().exit();
+      } catch (err) {
+        window.close();
+      }
+    });
+  </script>
+</body>
+</html>
