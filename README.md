@@ -10,9 +10,9 @@ soo, I had a problem, I have a watch: **Samsung galaxy watch active 2 (SM-R830)*
 
 # How it Works?
 
-first in 'app/' directory, is laying your app. *For testing here is simple app with image and some text*
+first in `app/` directory, is laying your app. *For testing here is simple app with image and some text*
 
-SaWaGaa2 is using 'sdb' to connect to watch over wifi and bypasses 'pkgmgr' and 'security-manager' with one script
+SaWaGaa2 is using `sdb` to connect to watch over wifi and bypasses `pkgmgr` and `security-manager` with one script
 
 **This is tested and written only for Watch active 2 and tizen os 5.5.0.2, please be careful**
 
@@ -25,12 +25,12 @@ You need:
  - Galaxy Watch active 2 (**SM-R830**) 
  - on watch wifi debugging is on
  - pc(tested on arch linux) with python3 and wifi 
- - offitial 'sdb' from Tizen Studio in 'PATH' (or set path to sdb with 'SDB=/path/to/sdb')
+ - offitial `sdb` from Tizen Studio in 'PATH' (or set path to sdb with `SDB=/path/to/sdb`)
 
 how to run in repo dir:
-'''bash
+```bash
 ./install.sh --addr 192.168.1.XXX:XXX
-'''
+```
 *for me it was ./install.sh --addr 192.168.1.100:26101*
 
 **on watch do not forget to accept debugging connection**
@@ -53,7 +53,7 @@ SDB=/path/to/sdb ./install.sh --addr 192.168.1.XXX:XXX
 
 ---
 
-'sdb' is not included in this repo, cause it's a proprietary programm and you need to install it manually
+`sdb` is not included in this repo, cause it's a proprietary programm and you need to install it manually
 
 ---
 
