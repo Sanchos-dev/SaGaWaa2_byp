@@ -65,7 +65,7 @@ def wait_for_device(sdb: Path, addr: str, timeout: int = 120) -> str:
             print("authorize please.")
             announced = True
         elif not announced:
-            print(f"waiting for watch on [addr} ...")
+            print(f"waiting for watch on {addr} ...")
             announced = True
         time.sleep(2)
     raise RuntimeError(

@@ -1,24 +1,24 @@
-## SaWaGaa2 bypass
+# SaGaWaa2 bypass
 
 ---
 
 What is this?
 
-soo, I had a problem, I have a watch: **Samsung galaxy watch active 2 (SM-R830)** and I needed to install some apps on it< but tizen os(for watches, on mine is *tizen 5.5.0.2*) is discontinued, I tried ofitial apps and *thats really an a piece of legacy shit*, you can't normally connect to the watch, you can't get certificate for the app, overall it looks and feels like shit, so I made this, SaWaGaa2_byp don't need root or samsung certs to install an app, you just need a watch connected to your wifi and developer mode on(and wifi debugging), that's it.
+soo, I had a problem, I have a watch: **Samsung galaxy watch active 2 (SM-R830)** and I needed to install some apps on it, but tizen os(for watches, on mine is *tizen 5.5.0.2*) is discontinued, I tried ofitial apps and *thats really an a piece of legacy shit*, you can't normally connect to the watch, you can't get certificate for the app, overall it looks and feels like shit, so I made this, SaGaWaa2_byp don't need root or samsung certs to install an app, you just need a watch connected to your wifi and developer mode on(and wifi debugging), that's it.
 
 ---
 
-# How it Works?
+## How it Works?
 
 first in `app/` directory, is laying your app. *For testing here is simple app with image and some text*
 
-SaWaGaa2 is using `sdb` to connect to watch over wifi and bypasses `pkgmgr` and `security-manager` with one script
+SaGaWaa2 is using `sdb` to connect to watch over wifi and bypasses `pkgmgr` and `security-manager` with one script
 
 **This is tested and written only for Watch active 2 and tizen os 5.5.0.2, please be careful**
 
 ---
 
-#How to use?
+## How to use?
 
 You need:
 
@@ -41,7 +41,7 @@ After updates reboot is not needed
 
 ---
 
-# Installer options:
+## Installer options:
 
 ```bash
 ./install.sh --no-launch          # install/update, but dont launch the app
